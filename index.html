@@ -43,8 +43,8 @@
   <div class="container">
     <!-- Hero Section -->
     <header>
-      <h1>Hi, I'm Peesam Sada</h1>
-      <p>B.Tech-CSE'24 | Aspiring Software Development or AI/ML Engineering</p>
+      <h1>Hi, I'm Sada</h1>
+      <p>B.Tech-CSE'24 | Open to entry-level roles in Software Development & AI/ML Engineering.</p>
       <a href="#projects" class="btn">View My Projects</a>
       <a href="https://github.com/sada-peesam" target="_blank" class="btn btn-outline">GitHub Profile</a>
       <a href="https://www.linkedin.com/in/sada-peesam/" target="_blank" class="btn btn-outline">LinkedIn</a>
@@ -62,8 +62,9 @@
       <div class="skills-grid">
         <span class="skill-tag">Python</span>
         <span class="skill-tag">SQL</span>
-        <span class="skill-tag">HTML5 & CSS3</span>
         <span class="skill-tag">C</span>
+        <span class="skill-tag">JavaScript</span>
+        <span class="skill-tag">HTML5 & CSS3</span>
         <span class="skill-tag">Flask</span>
         <span class="skill-tag">TensorFlow / Keras</span>
         <span class="skill-tag">MobileNetV2</span>
@@ -71,9 +72,23 @@
         <span class="skill-tag">Pandas & NumPy</span>
         <span class="skill-tag">Matplotlib</span>
         <span class="skill-tag">EDA & Predictive Modeling</span>
-        <span class="skill-tag">Git & GitHub</span>
+        <span class="skill-tag">Data Annotation</span>
+        <span class="skill-tag">AI/ML Fundamentals</span>
       </div>
     </section>
+    <section id="tools">
+    <h2>Tools & Productivity</h2>
+    <div class="skills-grid">
+      <span class="skill-tag">Visual Studio Code</span>
+      <span class="skill-tag">Jupyter Notebook</span>
+      <span class="skill-tag">Git & GitHub</span>
+      <span class="skill-tag">Google Colab</span>
+      <span class="skill-tag">Google Docs</span>
+      <span class="skill-tag">Google Sheets</span>
+      <span class="skill-tag">Microsoft Excel</span>
+      <span class="skill-tag">Microsoft Word</span>
+    </div>
+  </section>
 
     <!-- Projects Section -->
     <section id="projects">
@@ -84,13 +99,27 @@
         <h3>1. Vitamin Deficiency Detection Web Application</h3>
         <div class="tech-stack">Python • TensorFlow • MobileNetV2 • Flask • Pillow (PIL)</div>
         <ul>
-          <li>Built a web application that checks potential vitamin deficiencies from uploaded eye, tongue, skin, and nail photos.</li>
-          <li>Trained a MobileNetV2 deep learning model using transfer learning to classify deficiencies accurately.</li>
+          <li>A deep learning-based web application developed using Python, TensorFlow, and Flask to identify potential vitamin deficiency indicators from uploaded images.</li>
+          <li>The application uses a trained image classification model to categorize images into five classes: Healthy, Vitamin A, Vitamin B12, Vitamin C, and Vitamin D.</li>
           <li>Implemented a 70% confidence threshold check to filter out uncertain predictions and avoid wrong results.</li>
+           <li><strong>Key Features:</strong>
+              <ul>
+                  <li><strong>Image Classification:</strong> Analyzes uploaded images using a trained deep learning model.</li>
+                  <li><strong>Five Prediction Categories:</strong> Identifies Healthy, Vitamin A, Vitamin B12, Vitamin C, and Vitamin D categories.</li>
+                  <li><strong>Image Preprocessing: </strong> Resizes uploaded images to 224 × 224 pixels and applies MobileNetV2 preprocessing.</li>
+                  <li><strong>Confidence Score:</strong> Displays the model's prediction confidence percentage.</li>
+                  <li><strong>Low-Confidence Handling:</strong> Marks predictions below 70% confidence as inconclusive.</li>
+                  <li><strong>Prediction Probabilities:</strong> Displays probability scores for all five classification categories.</li>
+                  <li><strong>Nutrition Recommendations:</strong> Provides general dietary suggestions based on the predicted category.</li>
+                  <li><strong>Web Integration:</strong> Uses Flask to connect the trained model with a user-friendly image upload interface.</li>
+              </ul>
+          </li>
+        <li><strong>Technologies Used:</strong> Python, TensorFlow, Keras, MobileNetV2, Flask, NumPy, HTML, CSS.</li>
         </ul>
         <div class="project-links">
           <a href="https://github.com/sada-peesam/vitamin-deficiency-detection" target="_blank">View GitHub Code →</a>
         </div>
+        <li><strong>Note:</strong> This project is an experimental image-classification application, not a medically validated diagnostic tool. Its predictions should not replace professional medical testing or advice.</li>
       </div>
 
       <!-- Project 2 -->
@@ -122,8 +151,20 @@
         <h3>3. Task Manager App</h3>
         <div class="tech-stack">Python • Git • GitHub</div>
         <ul>
-          <li>Built a clean Task Manager application allowing users to add, view, mark as completed, and delete daily tasks.</li>
-          <li>Managed version control, branching, and structured documentation using Git and GitHub.</li>
+          <li>A simple, interactive command-line application developed using Python to manage daily tasks efficiently.</li>
+          <li>The application allows users to add new tasks, view their existing task list, and delete completed or unwanted tasks through a menu-driven interface.</li>
+           <li><strong>Key Features:</strong>
+              <ul>
+                  <li><strong>Add Tasks:</strong> Add new tasks to the task list.</li>
+                  <li><strong>View Tasks:</strong> Display all currently available tasks</li>
+                  <li><strong>Delete Tasks:</strong> Remove specific tasks from the list.</li>
+                  <li><strong>Menu-Driven Interface:</strong> Navigate through options using simple user input.</li>
+                  <li><strong>Task Validation:</strong> Displays a message when the requested task is not found.</li>
+              </ul>
+          </li>
+        <li><strong>Technologies Used:</strong> Python, Lists, Loops, Conditional Statements, Git, GitHub.</li>
+        <li><strong>Dataset:</strong> Simulated B.Tech student placement dataset containing 10 student records.</li>
+        </ul>
         </ul>
         <div class="project-links">
           <a href="https://github.com/sada-peesam/Task_Manager" target="_blank">View GitHub Code →</a>
@@ -135,9 +176,9 @@
     <section id="education">
       <h2>Education & Certifications</h2>
       <div class="card">
-        <h3>B.Tech in Computer Science and Engineering</h3>
-        <div class="tech-stack">Adikavi Nannaya University | Graduated: March 2024 | CGPA: 7.28</div>
-        <p><strong>Certifications:</strong> Machine Learning with Python (Pantech E-Learning), AI For Everyone (DeepLearning.AI - Coursera), Introduction to Artificial Intelligence (SkillUp), Introduction to Java Programming (Pantech), C Programming (Programming Hub).</p>
+        <h3>Bachelor of Technology in Computer Science and Engineering</h3>
+        <div class="tech-stack">Adikavi Nannaya University, Rajahmundry | Graduated: March 2024 | CGPA: 7.28</div>
+        <p><strong>Certifications:</strong> Machine Learning with Python (Pantech E-Learning) | AI For Everyone (DeepLearning.AI - Coursera) | Introduction to Artificial Intelligence (SkillUp) | Introduction to Java Programming (Pantech) | C Programming (Programming Hub).</p>
       </div>
     </section>
 
