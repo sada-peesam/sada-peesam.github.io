@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sada Peesam | Software & AI/ML Developer</title>
+  <title>Peesam Sada | Software, Data Analytics & AI/ML Developer</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
     body { background-color: #f8fafc; color: #1e293b; line-height: 1.6; }
@@ -12,7 +12,7 @@
     /* Header / Hero */
     header { text-align: center; padding: 60px 20px; background: #0f172a; color: #ffffff; border-radius: 12px; margin-bottom: 40px; }
     header h1 { font-size: 2.5rem; margin-bottom: 10px; }
-    header p { font-size: 1.15rem; color: #cbd5e1; max-width: 600px; margin: 0 auto 25px; }
+    header p { font-size: 1.1rem; color: #cbd5e1; max-width: 680px; margin: 0 auto 25px; }
     .btn { display: inline-block; padding: 10px 22px; background: #3b82f6; color: #fff; text-decoration: none; border-radius: 6px; font-weight: 600; margin: 5px; }
     .btn:hover { background: #2563eb; }
     .btn-outline { background: transparent; border: 1px solid #94a3b8; }
@@ -20,17 +20,19 @@
 
     /* Sections */
     h2 { font-size: 1.6rem; margin-bottom: 20px; color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 8px; }
-    section { margin-bottom: 50px; }
+    section { margin-bottom: 45px; }
 
     /* Skills */
     .skills-grid { display: flex; flex-wrap: wrap; gap: 10px; }
     .skill-tag { background: #e0f2fe; color: #0369a1; padding: 8px 16px; border-radius: 20px; font-weight: 600; font-size: 0.9rem; }
 
-    /* Projects */
-    .project-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 25px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.03); }
-    .project-card h3 { font-size: 1.3rem; color: #0f172a; margin-bottom: 8px; }
+    /* Cards (Projects, Education, Certifications) */
+    .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 25px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.03); }
+    .card h3 { font-size: 1.3rem; color: #0f172a; margin-bottom: 8px; }
     .tech-stack { font-size: 0.85rem; color: #64748b; font-weight: 600; margin-bottom: 12px; }
-    .project-links a { color: #2563eb; text-decoration: none; font-weight: 600; margin-right: 15px; font-size: 0.95rem; }
+    .card ul { margin-left: 20px; margin-bottom: 15px; color: #334155; }
+    .card li { margin-bottom: 6px; }
+    .project-links a { color: #2563eb; text-decoration: none; font-weight: 600; margin-right: 18px; font-size: 0.95rem; }
     .project-links a:hover { text-decoration: underline; }
 
     /* Footer */
@@ -41,11 +43,18 @@
   <div class="container">
     <!-- Hero Section -->
     <header>
-      <h1>Hi, I'm Sada Peesam</h1>
-      <p>B.Tech Computer Science & Engineering Graduate | Aspiring Backend Developer, AI/ML Engineer & Data Analyst</p>
+      <h1>Hi, I'm Peesam Sada</h1>
+      <p>B.Tech Computer Science Graduate (2024) | Software Development, Data Analytics & Python / ML Engineering</p>
       <a href="#projects" class="btn">View My Projects</a>
       <a href="https://github.com" target="_blank" class="btn btn-outline">GitHub Profile</a>
+      <a href="https://linkedin.com" target="_blank" class="btn btn-outline">LinkedIn</a>
     </header>
+
+    <!-- About / Summary -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>B.Tech Computer Science graduate based in Hyderabad with hands-on experience building end-to-end Deep Learning, Machine Learning, and Flask web applications. Strong in Python, SQL, Exploratory Data Analysis (EDA), Transfer Learning, and reproducible workflows using Git and GitHub.</p>
+    </section>
 
     <!-- Skills Section -->
     <section id="skills">
@@ -53,12 +62,15 @@
       <div class="skills-grid">
         <span class="skill-tag">Python</span>
         <span class="skill-tag">SQL</span>
+        <span class="skill-tag">HTML5 & CSS3</span>
         <span class="skill-tag">C</span>
         <span class="skill-tag">Flask</span>
         <span class="skill-tag">TensorFlow / Keras</span>
+        <span class="skill-tag">MobileNetV2</span>
         <span class="skill-tag">Scikit-Learn</span>
         <span class="skill-tag">Pandas & NumPy</span>
-        <span class="skill-tag">HTML & CSS</span>
+        <span class="skill-tag">Matplotlib</span>
+        <span class="skill-tag">EDA & Predictive Modeling</span>
         <span class="skill-tag">Git & GitHub</span>
       </div>
     </section>
@@ -68,42 +80,71 @@
       <h2>Featured Projects</h2>
 
       <!-- Project 1 -->
-      <div class="project-card">
-        <h3>Vitamin Deficiency Detection Web App</h3>
-        <div class="tech-stack">Python • Flask • TensorFlow (MobileNetV2) • HTML/CSS</div>
-        <p>Built an end-to-end machine learning web application that classifies potential vitamin deficiencies from user-uploaded images using a fine-tuned MobileNetV2 deep learning model.</p>
-        <br>
+      <div class="card">
+        <h3>1. Vitamin Deficiency Detection Web Application</h3>
+        <div class="tech-stack">Python • TensorFlow • MobileNetV2 • Flask • Pillow (PIL)</div>
+        <ul>
+          <li>Built a web application that checks potential vitamin deficiencies from uploaded eye, tongue, skin, and nail photos.</li>
+          <li>Trained a MobileNetV2 deep learning model using transfer learning to classify deficiencies accurately.</li>
+          <li>Implemented a 70% confidence threshold check to filter out uncertain predictions and avoid wrong results.</li>
+        </ul>
         <div class="project-links">
-          <a href="https://github.com" target="_blank">GitHub Code →</a>
+          <a href="https://github.com" target="_blank">View GitHub Code →</a>
         </div>
       </div>
 
-      <!-- Project 2 (Placeholder) -->
-      <div class="project-card">
-        <h3>Project 2 Title (e.g., SQL Data Analysis / Backend API)</h3>
-        <div class="tech-stack">Python • SQL • Pandas</div>
-        <p>Describe what problem this project solves, what tools you used, and the key result or feature you built.</p>
-        <br>
+      <!-- Project 2 -->
+      <div class="card">
+        <h3>2. B.Tech Placement Analysis & Prediction</h3>
+        <div class="tech-stack">Python • Pandas • Matplotlib • Scikit-Learn</div>
+        <ul>
+          <li>Analyzed student placement datasets to identify which branches and technical skills yield the highest packages.</li>
+          <li>Uncovered key trends showing AI & ML (18.0 LPA) and Web Development (16.0 LPA) achieved the top salary packages.</li>
+          <li>Built a supervised prediction model using Scikit-Learn to estimate placement outcomes.</li>
+        </ul>
         <div class="project-links">
-          <a href="https://github.com" target="_blank">GitHub Code →</a>
+          <a href="https://github.com" target="_blank">View GitHub Code →</a>
         </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="card">
+        <h3>3. Task Manager App</h3>
+        <div class="tech-stack">Python • Git • GitHub</div>
+        <ul>
+          <li>Built a clean Task Manager application allowing users to add, view, mark as completed, and delete daily tasks.</li>
+          <li>Managed version control, branching, and structured documentation using Git and GitHub.</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://github.com" target="_blank">View GitHub Code →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section id="education">
+      <h2>Education & Certifications</h2>
+      <div class="card">
+        <h3>B.Tech in Computer Science and Engineering</h3>
+        <div class="tech-stack">Adikavi Nannaya University | Graduated: March 2024 | CGPA: 7.28</div>
+        <p><strong>Certifications:</strong> Machine Learning with Python (Pantech E-Learning), AI For Everyone (DeepLearning.AI - Coursera), Introduction to Artificial Intelligence (SkillUp), Introduction to Java Programming (Pantech), C Programming (Programming Hub), DRA Certified (IIBF).</p>
       </div>
     </section>
 
     <!-- Contact Section -->
     <section id="contact">
       <h2>Contact & Links</h2>
-      <p>Open to entry-level roles in Backend Development, AI/ML, and Data Analytics.</p>
+      <p>Based in Hyderabad | Open to entry-level roles in Software Development, Data Analytics, and Python/ML Engineering.</p>
       <br>
       <div class="project-links">
-        <a href="mailto:your-email@example.com">Email Me</a>
+        <a href="mailto:sadapeesam13@gmail.com">sadapeesam13@gmail.com</a>
         <a href="https://github.com" target="_blank">GitHub</a>
         <a href="https://linkedin.com" target="_blank">LinkedIn</a>
       </div>
     </section>
 
     <footer>
-      <p>© 2026 Sada Peesam. Hosted on GitHub Pages.</p>
+      <p>© 2026 Peesam Sada. Hosted on GitHub Pages.</p>
     </footer>
   </div>
 </body>
